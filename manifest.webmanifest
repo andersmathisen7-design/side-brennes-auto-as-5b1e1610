@@ -1,0 +1,25 @@
+{
+  "name": "Brennes Auto AS",
+  "short_name": "Brennes Auto",
+  "description": "Brennes Auto AS er et bilverksted i Sarpsborg. Vi tar service, vedlikehold og reparasjoner på bilen din. Ring eller send e-post.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14325c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

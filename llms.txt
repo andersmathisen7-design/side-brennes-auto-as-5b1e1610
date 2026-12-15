@@ -1,0 +1,15 @@
+# Brennes Auto AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Sarpsborg
+- E-post: post@brennes.no
+- Telefon: 69 16 17 00
+
+## Tjenester
+
+- Service og vedlikehold: Jevnlig service og vedlikehold, så bilen holder seg i god stand.
+- Reparasjoner: Har bilen fått en feil eller skade? Vi reparerer bilen på verkstedet vårt i Sarpsborg.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
